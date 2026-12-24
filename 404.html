@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zippi coffee · Coming soon to Calicut</title>
+<meta name="description" content="Zippi coffee is coming soon to Calicut. Grab. Sip. Smile.">
+<meta name="theme-color" content="#162190">
+<link rel="icon" href="/img/zippi-bean-app-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 24px;color:#F3ECE1;font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:radial-gradient(120% 80% at 50% 0%,#2a39c9 0%,#162190 55%,#0d145e 100%)}
+.logo{width:150px;height:auto}
+.cup{height:min(40vh,360px);width:auto;margin:28px 0 6px;filter:drop-shadow(0 24px 30px rgba(0,0,0,.35))}
+h1{font-weight:800;font-size:clamp(32px,6vw,58px);line-height:1.08;margin:18px 0 0;letter-spacing:-.01em}
+.tag{font-weight:700;font-size:clamp(18px,2.6vw,24px);color:#F3D08A;margin:16px 0 0;letter-spacing:.04em}
+.mail{display:inline-block;margin-top:30px;padding:14px 26px;border-radius:999px;background:#F3ECE1;color:#162190;font-weight:800;font-size:17px;text-decoration:none}
+.mail:hover{background:#fff}
+footer{margin-top:36px;font-size:13px;font-weight:500;color:#DEE0EF;opacity:.75}
+@media (max-width:480px){.logo{width:120px}}
+</style>
+</head>
+<body>
+<img class="logo" src="/img/zippi-bean-reversed.svg" alt="Zippi coffee">
+<img class="cup" src="/img/milky-zippi.webp" alt="A Zippi iced coffee">
+<h1>Fresh coffee,<br>coming soon <span style="white-space:nowrap">to Calicut.</span></h1>
+<p class="tag">Grab. Sip. Smile.</p>
+<a class="mail" href="mailto:hello@zippicoffee.com">hello@zippicoffee.com</a>
+<footer>© 2026 Zippi coffee</footer>
+<script>
+if ("serviceWorker" in navigator) navigator.serviceWorker.getRegistrations().then(rs => rs.forEach(r => r.unregister()));
+</script>
+</body>
+</html>
